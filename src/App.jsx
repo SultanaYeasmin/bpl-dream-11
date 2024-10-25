@@ -21,12 +21,6 @@ function App() {
       .then(data => setPlayers(data))
   }, [])
 
-// const handleAddMorePlayer = (state) = {
-//  const new = state;
-//   setStatus(new);
-// }
-
-
   const handleDelete = (playerId) => {
     const newSelectedList = selectedList.filter(p => playerId !== p.playerId);
     console.log(newSelectedList, playerId);
