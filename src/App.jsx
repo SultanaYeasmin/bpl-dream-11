@@ -21,6 +21,12 @@ function App() {
       .then(data => setPlayers(data))
   }, [])
 
+// const handleAddMorePlayer = (state) = {
+//  const new = state;
+//   setStatus(new);
+// }
+
+
   const handleDelete = (playerId) => {
     const newSelectedList = selectedList.filter(p => playerId !== p.playerId);
     console.log(newSelectedList, playerId);
@@ -36,6 +42,8 @@ function App() {
         if (!isExist) {
           const newSelected = [...selectedList, player]
           setSelected(newSelected);
+          const newCredit = credit - player.bidding_price;
+          setCredit(newCredit);
         }
         else {
           alert("already exist")
@@ -51,7 +59,7 @@ function App() {
   }
 
   const handleCredit = () => {
-    const newCredit = 1000000 + credit;
+    const newCredit = 10000000 + credit;
     setCredit(newCredit);
   }
 
@@ -73,7 +81,7 @@ function App() {
         <Nav credit={credit}></Nav>
         <Banner handleCredit={handleCredit}></Banner>
         <Toggle selectedList={selectedList} status={status} handleAvailable={handleAvailable}></Toggle>
-        {status ? <Players players={players} handleSelectedPlayers={handleSelectedPlayers}></Players> : <Selected handleDelete={handleDelete} selectedList={selectedList} ></Selected>}
+        {status ? <Players players={players} handleSelectedPlayers={handleSelectedPlayers}></Players> : <Selected handleDelete={handleDelete} selectedList={selectedList} handleAvailable={handleAvailable}></Selected>}
         {/* <Newsletter></Newsletter> */}
         <Footer></Footer>
 

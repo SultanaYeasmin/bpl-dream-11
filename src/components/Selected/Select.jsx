@@ -1,8 +1,9 @@
 import PropTypes from 'prop-types';
 
-const Select = ({oneSelect, handleDelete}) => {
+const Select = ({oneSelect, handleDelete, handleAvailable}) => {
     const { playerId, name, image, role, bidding_price } = oneSelect;
     return (
+        <>
         <div className='container mx-auto flex justify-between border p-6 m-6 rounded-xl items-center'>
             <div className='flex flex-start gap-4'>
                 <div><img className='w-20 h-20 rounded-2xl' src={image} /></div>
@@ -18,11 +19,14 @@ const Select = ({oneSelect, handleDelete}) => {
                 </button>
             </div>
         </div>
+        
+        </>
     );
 };
 
 Select.propTypes = {
     oneSelect: PropTypes.object,
- handleDelete: PropTypes.func
+ handleDelete: PropTypes.func,
+ handleAvailable: PropTypes.func
 }
 export default Select;
