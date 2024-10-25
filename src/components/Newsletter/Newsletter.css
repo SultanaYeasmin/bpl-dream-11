@@ -1,0 +1,6 @@
+.bg-btn{
+    background-image: url(./../../../assets/bgShadow.png);
+    background-repeat: no-repeat;
+    border-radius: 24px;
+    margin-top: 150px;
+}

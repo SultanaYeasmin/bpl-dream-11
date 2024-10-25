@@ -1,0 +1,124 @@
+
+[
+    {
+        "playerId": 1,
+        "name": "Virat Kohli",
+        "country": "India",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Virat_Kohli_portrait.jpg",
+        "role": "Batsman",
+        "role": "Batsman",
+        "batting_type": "Right-hand Bat",
+        "bowling_type": "None",
+        "bidding_price": 2000000
+    },
+    {
+        "playerId": 2,
+        "name": "Kane Williamson",
+        "country": "New Zealand",
+        "image": "https://i.ibb.co.com/7pDVFRF/Kane-williamson.jpg",
+        "role": "Batsman",
+        "batting_type": "Right-hand Bat",
+        "bowling_type": "Off-spin",
+        "bidding_price": 1800000
+    },
+    {
+        "playerId": 3,
+        "name": "Mitchell Starc",
+        "country": "Australia",
+        "image": "https://i.ibb.co.com/934v4W8/Mitchell-Starc.jpg",
+        "role": "Bowler",
+        "batting_type": "Left-hand Bat",
+        "bowling_type": "Left-arm Fast",
+        "bidding_price": 1600000
+    },
+    {
+        "playerId": 4,
+        "name": "Ben Stokes",
+        "country": "England",
+        "image": "https://i.ibb.co.com/VHCK6CY/Ben-Stokes.jpg",
+        "role": "All-rounder",
+        "batting_type": "Left-hand Bat",
+        "bowling_type": "Right-arm Fast-medium",
+        "bidding_price": 2200000
+    },
+    {
+        "playerId": 5,
+        "name": "Jasprit Bumrah",
+        "country": "India",
+        "image": "https://i.ibb.co.com/0ryn8S2/bhumrah.jpg",
+        "role": "Bowler",
+        "batting_type": "Right-hand Bat",
+        "bowling_type": "Right-arm Fast",
+        "bidding_price": 1500000
+    },
+    {
+        "playerId": 6,
+        "name": "Rashid Khan",
+        "country": "Afghanistan",
+        "image": "https://i.ibb.co.com/0ncfjhG/rashid.jpg",
+        "role": "Bowler",
+        "batting_type": "Right-hand Bat",
+        "bowling_type": "Leg-spin",
+        "bidding_price": 1700000
+    },
+    {
+        "playerId": 7,
+        "name": "Jos Buttler",
+        "country": "England",
+        "image": "https://i.ibb.co.com/pdD8LJr/buttler.jpg",
+        "role": "Wicketkeeper Batsman",
+        "batting_type": "Right-hand Bat",
+        "bowling_type": "None",
+        "bidding_price": 1900000
+    },
+    {
+        "playerId": 8,
+        "name": "Quinton de Kock",
+        "country": "South Africa",
+        "image": "https://i.ibb.co.com/4t0t3mK/quinton-de-kock.jpg",
+        "role": "Wicketkeeper Batsman",
+        "batting_type": "Left-hand Bat",
+        "bowling_type": "None",
+        "bidding_price": 1750000
+    },
+    {
+        "playerId": 9,
+        "name": "Pat Cummins",
+        "country": "Australia",
+        "image": "https://i.ibb.co.com/C6NTrgg/pat.jpg",
+        "role": "Bowler",
+        "batting_type": "Right-hand Bat",
+        "bowling_type": "Right-arm Fast",
+        "bidding_price": 2100000
+    },
+    {
+        "playerId": 10,
+        "name": "AB de Villiers",
+        "country": "South Africa",
+        "image": "https://i.ibb.co.com/3W3L1d5/AB-de-Villiers.webp",
+        "role": "Batsman",
+        "batting_type": "Right-hand Bat",
+        "bowling_type": "None",
+        "bidding_price": 2000000
+    },
+    {
+        "playerId": 11,
+        "name": "Shaheen Afridi",
+        "country": "Pakistan",
+        "image": "https://i.ibb.co.com/9Hr7n7z/Shaheen-Afridi.png",
+        "role": "Bowler",
+        "batting_type": "Left-hand Bat",
+        "bowling_type": "Left-arm Fast",
+        "bidding_price": 1600000
+    },
+    {
+        "playerId": 12,
+        "name": "Andre Russell",
+        "country": "West Indies",
+        "image": "https://i.ibb.co.com/z7JWQ0B/russel.jpg",
+        "role": "All-rounder",
+        "batting_type": "Right-hand Bat",
+        "bowling_type": "Right-arm Fast-medium",
+        "bidding_price": 2300000
+    }
+]
