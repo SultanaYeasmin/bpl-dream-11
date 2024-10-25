@@ -7,6 +7,8 @@ import Players from './components/Players/Players';
 import Selected from './components/Selected/Selected';
 import Footer from './components/Footer/Footer';
 // import Newsletter from './components/Newsletter/Newsletter';
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 
 function App() {
@@ -25,6 +27,7 @@ function App() {
     const newSelectedList = selectedList.filter(p => playerId !== p.playerId);
     console.log(newSelectedList, playerId);
     setSelected(newSelectedList);
+    toast.warning("Player removed")
   }
 
   const handleSelectedPlayers = player => {
@@ -38,23 +41,25 @@ function App() {
           setSelected(newSelected);
           const newCredit = credit - player.bidding_price;
           setCredit(newCredit);
+          toast.success(`Congrats! ${player.name} is now in your squad`)
         }
         else {
-          alert("already exist")
+          toast.warning("Player already selected!")
         }
       }
       else {
-        alert("not more than 6 allowed")
+        toast.warning("Sorry! You can not select more than 6 players!")
       }
     }
     else {
-      alert("sry! no money")
+      toast.error("Not enough money to buy this player. Claim some credit.")
     }
   }
 
   const handleCredit = () => {
     const newCredit = 10000000 + credit;
     setCredit(newCredit);
+    toast.success("Credit Added to your Account")
   }
 
   const handleAvailable = (status) => {
@@ -78,7 +83,7 @@ function App() {
         {status ? <Players players={players} handleSelectedPlayers={handleSelectedPlayers}></Players> : <Selected handleDelete={handleDelete} selectedList={selectedList} handleAvailable={handleAvailable}></Selected>}
         {/* <Newsletter></Newsletter> */}
         <Footer></Footer>
-
+        <ToastContainer />
 
       </div>
     </>
