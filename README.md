@@ -54,3 +54,7 @@ If they don’t, an alert informs them that they don’t have enough coins to ma
 **Purpose:** This feature allows users to interactively manage their budget by earning coins over time, adding engagement and flexibility to the player selection process. It’s also a user-friendly way to ensure that they are not permanently limited if they spend all their coins.
 
 These features combine to create an interactive and engaging user experience for building a cricket team, with strategy and budget management integrated into the selection process.
+
+
+# Live Page Link: 
+https://assignment-7-sya.netlify.app/
