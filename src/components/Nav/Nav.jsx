@@ -1,9 +1,11 @@
 import PropTypes from 'prop-types';
-import coin from "./../../../assets/coin.png"
+import coin from "./../../../assets/coin.png";
+import logo from "./../../../assets/logo.png";
+
 const Nav = ({credit}) => {
     return (
         <div className="flex justify-between text-sm md:text-lg color-[#131313]/70 my-9 container mx-auto">
-            <img className="w-20 h-20 p-2" src="./../../../assets/logo.png"/>
+            <img className="w-20 h-20 p-2" src={logo}/>
             <div className="p-2" >
                 <ul className="flex justify-end gap-3 md:gap-12 items-center">
                     <li>Home</li>

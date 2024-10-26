@@ -1,11 +1,11 @@
-
+import logoFooter from "./../../../assets/logoFooter.png" ;
 
 const Footer = () => {
     return (
         <div className="bg-black mt-[200px]">
             <div>
                 <div className="flex justify-center pt-[200px] pb-16">
-                    <img src="./../../../assets/logoFooter.png" alt="" />
+                    <img src={logoFooter} alt="" />
                 </div>
                 <footer className="footer grid-flow-row lg:grid-flow-col bg-black p-10 container mx-auto pb-10">
                     <nav className="lg:w-[260px] px-10">

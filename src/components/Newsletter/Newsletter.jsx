@@ -3,7 +3,7 @@ import './Newsletter.css';
 const Newsletter = () => {
     return (
         <div className="relative container mx-auto">
-            <div className="flex justify-center p-[88px] bg-btn h-[300px] absolute z-10 bottom-[850px] lg:bottom-[580px] w-full outline outline-1 outline-offset-8 outline-[#FFFFFF] ">
+            <div className="flex justify-center p-[88px] bg-btn h-[300px] absolute z-10 bottom-[900px] lg:bottom-[600px] w-full outline outline-1 outline-offset-8 outline-[#FFFFFF] ">
                 <form className="">
                     <h6 className="text-black text-center font-bold">Subscribe to our Newsletter</h6>
                     <fieldset className="form-control w-80">
