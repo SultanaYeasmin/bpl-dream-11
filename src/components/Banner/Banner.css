@@ -1,3 +1,5 @@
 .banner-bg{
     background-image: url('./../../../assets/bgShadow.png');
+    background-size:cover;
+    background-repeat: no-repeat;
 }

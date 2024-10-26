@@ -7,18 +7,18 @@ const Footer = () => {
                 <div className="flex justify-center pt-[200px] pb-16">
                     <img src="./../../../assets/logoFooter.png" alt="" />
                 </div>
-                <footer className="footer grid-flow-row lg:grid-flow-col place-items-start  bg-black p-10 container mx-auto pb-10">
+                <footer className="footer grid-flow-row lg:grid-flow-col bg-black p-10 container mx-auto pb-10">
                     <nav className="lg:w-[260px] px-10">
                         <h6 className="text-[#FFFFFF]">About Us</h6>
-                        <p className="text-white/60 my-2 lg:w-[80%]">We are a passionate team dedicated to providing the best services to our customers.</p>
+                        <p className="text-white/60 my-2 lg:w-[85%]">We are a passionate team dedicated to providing the best services to our customers.</p>
                     </nav>
                     <nav className="lg:w-[120px] px-10">
                         <h6 className="text-[#FFFFFF] lg:-indent-8">Quick Links</h6>
                         
-                        <a className="link link-hover text-white/60 list-item my-2">Home</a>
-                        <a className="link link-hover text-white/60 list-item mb-2">Services</a> 
-                         <a className="link link-hover text-white/60 list-item">About</a>    
-                        <a className="link link-hover text-white/60 list-item my-2">Contact</a>  
+                        <a className="link link-hover text-white/60 lg:list-item my-2">Home</a>
+                        <a className="link link-hover text-white/60 lg:list-item mb-2">Services</a> 
+                         <a className="link link-hover text-white/60 lg:list-item">About</a>    
+                        <a className="link link-hover text-white/60 lg:list-item my-2">Contact</a>  
                        
                     </nav>
 

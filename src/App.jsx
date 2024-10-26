@@ -6,7 +6,7 @@ import Toggle from './components/Toggle/Toggle';
 import Players from './components/Players/Players';
 import Selected from './components/Selected/Selected';
 import Footer from './components/Footer/Footer';
-// import Newsletter from './components/Newsletter/Newsletter';
+import Newsletter from './components/Newsletter/Newsletter';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
@@ -81,8 +81,8 @@ function App() {
         <Banner handleCredit={handleCredit}></Banner>
         <Toggle selectedList={selectedList} status={status} handleAvailable={handleAvailable}></Toggle>
         {status ? <Players players={players} handleSelectedPlayers={handleSelectedPlayers}></Players> : <Selected handleDelete={handleDelete} selectedList={selectedList} handleAvailable={handleAvailable}></Selected>}
-        {/* <Newsletter></Newsletter> */}
         <Footer></Footer>
+        <Newsletter></Newsletter>
         <ToastContainer />
 
       </div>

@@ -6,7 +6,7 @@ const Toggle = ({ handleAvailable, status, selectedList }) => {
     return (
         <>
             <div className="container mx-auto flex justify-between items-center my-9 px-4">
-                <div className='text-2xl font-bold'>
+                <div className='text-base lg:text-2xl font-bold'>
                     {status ? "Available Players" : `Selected Players (${selectedList.length}/6)`}
 
                 </div>
