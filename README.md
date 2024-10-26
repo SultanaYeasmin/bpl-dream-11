@@ -25,6 +25,8 @@ This project was built using the following technologies:
 
 **React**: For building the user interface and managing component-based architecture.
 
+**React-Toastify**: all alerts in the interface has been replaced with React-Toastify for better user notifications.
+
 
 ## 3 key features of your project:
 Here are three key features of the cricket team selection project:
