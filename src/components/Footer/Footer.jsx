@@ -6,25 +6,25 @@ const Footer = () => {
             <div>
                 <div className="flex justify-center pt-[200px] pb-16">
                     <img src="./../../../assets/logoFooter.png" alt="" />
-
                 </div>
-                <footer className="grid grid-cols-1 md:grid-cols-3 bg-black hp-10 container mx-auto justify-self-center pb-10">
-                    <nav className="w-2/3">
+                <footer className="footer grid-flow-row lg:grid-flow-col place-items-start  bg-black p-10 container mx-auto pb-10">
+                    <nav className="lg:w-[260px] px-10">
                         <h6 className="text-[#FFFFFF]">About Us</h6>
-                        <p className="text-white/60">We are a passionate team dedicated to providing the best services to our customers.</p>
+                        <p className="text-white/60 my-2 lg:w-[80%]">We are a passionate team dedicated to providing the best services to our customers.</p>
                     </nav>
-                    <nav>
-                        <h6 className="text-[#FFFFFF]">Quick Links</h6>
-                        <li><a className="link link-hover text-white/6hh0">Home</a></li>
-                        <li>   <a className="link link-hover text-white/60">Services</a>   </li>
-                        <li>    <a className="link link-hover text-white/60">About</a>           </li>
-                      <li>     <a className="link link-hover text-white/60">Contact</a>              </li>
+                    <nav className="lg:w-[120px] px-10">
+                        <h6 className="text-[#FFFFFF] lg:-indent-8">Quick Links</h6>
+                        
+                        <a className="link link-hover text-white/60 list-item my-2">Home</a>
+                        <a className="link link-hover text-white/60 list-item mb-2">Services</a> 
+                         <a className="link link-hover text-white/60 list-item">About</a>    
+                        <a className="link link-hover text-white/60 list-item my-2">Contact</a>  
                        
                     </nav>
 
-                    <form>
+                    <form className="px-10" >
                         <h6 className="text-[#FFFFFF]">Subscribe</h6>
-                        <fieldset className="form-control w-80">
+                        <fieldset className="form-control w-40">
                             <label className="label">
                                 <span className="label-text text-white/60">Subscribe to our newsletter for the latest updates.</span>
                             </label>
@@ -33,13 +33,15 @@ const Footer = () => {
                                     type="text"
                                     placeholder="Enter your email"
                                     className="input input-bordered join-item" />
-                                <button className="btn btn-primary join-item">Subscribe</button>
+                                <button className="btn text-black font-bold join-item bg-gradient-to-r from-yellow-500/50 to-pink-500/80 px-5">Subscribe</button>
                             </div>
                         </fieldset>
                     </form>
                 </footer>
             </div>
             <hr />
+            {/*  */}
+            <p className="text-white/60 container mx-auto flex justify-center py-10 text-base"> ©{new Date().getFullYear()} Your Company All Rights Reserved.</p>
 
 
         </div>

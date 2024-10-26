@@ -2,7 +2,7 @@ import PropTypes from 'prop-types';
 import './Player.css'
 
 const Player = ({ player, handleSelectedPlayers }) => {
-    const { playerId, name, country, image, role, batting_type, bidding_price } = player;
+    const { name, country, image, role, batting_type, bidding_price } = player;
     return (
 
         <div className='card'>
@@ -12,12 +12,12 @@ const Player = ({ player, handleSelectedPlayers }) => {
             <div className='flex my-2 md:my-3'>
                 <span><i className="fa-solid fa-user w-7 h-7 rounded"></i></span> <h3 className='font-semibold text-base lg:text-xl'>{name}</h3>
             </div>
-            <div className='flex justify-between items-center'>
-                <div className='text-[#131313]/60'>
-                    <i className="fa-solid fa-flag"> </i> {country}
+            <div className='flex justify-between items-baseline'>
+                <div className='text-[#131313]/60 lg:text-[12px]'>
+                    <i className="fa-solid fa-flag "> </i> {country}
                 </div>
                 <div>
-                    <button className='btn mb-3'>{role}</button>
+                    <button className='btn btn-sm mb-3 lg:text-[12px]'>{role}</button>
                 </div>
             </div>
             <hr />
@@ -26,9 +26,9 @@ const Player = ({ player, handleSelectedPlayers }) => {
                 <h5 className='font-bold'>Left-Hand-Bat</h5>
                 <h5 className='text-[#131313]/70'>{batting_type}</h5>
             </div>
-            <div className='flex justify-between'>
+            <div className='flex justify-between items-baseline'>
                 <h5 className='font-bold'>Price: {bidding_price}</h5>
-                <button onClick={() => handleSelectedPlayers(player)}>Choose Player</button>
+                <button className='btn btn-sm btn-outline btn-success' onClick={() => handleSelectedPlayers(player)}>Choose Player</button>
             </div>
         </div>
     );

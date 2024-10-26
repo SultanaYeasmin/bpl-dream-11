@@ -10,7 +10,7 @@ const Nav = ({credit}) => {
                     <li>Fixture</li>
                     <li>Teams</li>
                     <li>Schedules</li>
-                    <li> <button className="flex gap-1 md:gap-4 px-3 md:px-5 py-2 md:py-4 font-semibold border rounded-xl items-center text-base">{credit} Coin  <img src={coin}/></button></li>
+                    <li> <button className="flex gap-1 md:gap-4 px-3 md:px-5 py-2 md:py-4 font-bold border rounded-xl items-center text-sm">{credit} Coin  <img className='w-5 lg:w-10'  src={coin}/></button></li>
                 </ul>
             </div>
 

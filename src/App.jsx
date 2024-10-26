@@ -41,10 +41,10 @@ function App() {
           setSelected(newSelected);
           const newCredit = credit - player.bidding_price;
           setCredit(newCredit);
-          toast.success(`Congrats! ${player.name} is now in your squad`)
+          toast.success(`Congrats! ${player.name} is now in your squad 👏👏`)
         }
         else {
-          toast.warning("Player already selected!")
+          toast.warning(`${player.name} already selected!`)
         }
       }
       else {
@@ -52,14 +52,14 @@ function App() {
       }
     }
     else {
-      toast.error("Not enough money to buy this player. Claim some credit.")
+      toast.error("Not enough money to buy this player☹️. Claim some credit.")
     }
   }
 
   const handleCredit = () => {
     const newCredit = 10000000 + credit;
     setCredit(newCredit);
-    toast.success("Credit Added to your Account")
+    toast.success("Credit Added to your Account👍")
   }
 
   const handleAvailable = (status) => {
