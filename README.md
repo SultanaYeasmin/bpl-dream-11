@@ -1,9 +1,9 @@
-# Name of your project: 
+# Name of the project: 
 BPL-DREAM 11
 
 
 ## A brief description:
-This project involves building a React-based application where users can select and manage cricket players for a team.
+This project involves building a React-based application where users can select and manage cricket players for a team of maximum 6 members when the credit amount is sufficient. if available money is less than the bidding price, users will not able to purchase players. In addition, selecting same player multiple times and selection of more than 6 players is not allowed. Also, users can remove the players from the selected list if required. 
 
 
 ## Technologies used:
